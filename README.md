@@ -1,9 +1,5 @@
-![Six illustrated characters in a sunlit studio with a whiteboard and drawing tablet](assets/banner.jpg)
+![工作室横幅](./assets/banner.jpg)
 
-# Hi, I'm JungleKofa
+白天搞具身与视觉，晚上搭自己的工具和 agent 工作流。
 
-I build software for everyday tasks. I'm working on **LinBiliOps** to manage Bilibili campaigns and videos, and **LinBean** to track personal finances.
-
-I also explore embodied AI and computer vision.
-
-[Find me on GitHub](https://github.com/JungleKofa)
+X: [@watwerwwlin](https://x.com/watwerwwlin)
